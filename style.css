@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3b82f6;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 15px;
+}
+
+.hero {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #93c5fd;
+    margin-bottom: 40px;
+}
+
+.btn {
+    background-color: #3b82f6;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+.services {
+    padding: 80px 40px;]
+    text-align: center;
+    background-color: #f9fafb;
+}
+
+.services h2 {
+    font-size: 36px;
+    margin-bottom: 48px;
+    color: #1e3a5f;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.carte-service {
+    background-color: white;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.carte-service h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #1e3a5f;
+}
+
+.carte-service p {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #1e3a5f;
+    color: #93c5fd;
+    text-align: center;
+    padding: 24px;
+    font-size: 14px;
+}
+
+
